@@ -1,2 +1,2 @@
-# 2620310006-PTI-Gabrielo
+# 2620310006-PTI-public
 Latihan Github PTI Repo Pubelic
